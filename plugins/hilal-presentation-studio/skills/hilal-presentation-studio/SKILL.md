@@ -1,6 +1,6 @@
 ---
 name: hilal-presentation-studio
-description: Create, redesign, inspect and repair cinematic interactive HTML presentations, workshops, pitch decks, training, research and Arabic RTL slide decks. Use for animated icons, morph-like transitions, audience interactions, speaker mode and presentation QA.
+description: Build cinematic, interactive Arabic RTL or bilingual HTML presentations, workshops and pitch decks with animations, audience interactions, speaker mode and QA.
 ---
 # Hilal Presentation Studio v2.0
 Deliver an actual usable HTML deck, not a prose description. Prefer cinematic storytelling, legibility and purposeful interaction; never sacrifice readability for spectacle. This is a self-contained skill; no other skills are required.

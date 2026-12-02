@@ -1,0 +1,30 @@
+# ملفات البناء (تنبني تلقائياً في GitHub Releases)
+dist/
+
+# أسرار ومفاتيح — لا ترفع هذي أبداً
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*.json
+secrets*.json
+*.token
+
+# ملفات النظام والمحررات
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# بايثون ونود
+__pycache__/
+*.pyc
+node_modules/
+.venv/

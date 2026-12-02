@@ -1,0 +1,16 @@
+{
+  "name": "alwanees-skills",
+  "description": "مكتبة سكيلات Claude من الونيس — Claude Skills by ALWANEES89",
+  "owner": {
+    "name": "ALWANEES89",
+    "url": "https://github.com/ALWANEES89"
+  },
+  "plugins": [
+    {
+      "name": "hilal-presentation-studio",
+      "source": "./plugins/hilal-presentation-studio",
+      "description": "Build cinematic, interactive Arabic RTL or bilingual HTML presentations, workshops and pitch decks with animations, audience interactions, speaker mode and QA.",
+      "version": "2.0.0"
+    }
+  ]
+}

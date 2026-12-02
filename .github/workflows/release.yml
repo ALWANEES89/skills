@@ -1,0 +1,50 @@
+name: Build & publish skill ZIPs
+
+# كل ما ترفع أو تعدّل سكيل، يتحقق منها ويبني ملفات ZIP وينشرها في Releases
+on:
+  push:
+    branches: [main]
+    paths:
+      - "plugins/**"
+      - ".claude-plugin/**"
+      - "scripts/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check skills
+        run: python3 scripts/skills.py check
+
+      - name: Build ZIPs
+        run: python3 scripts/skills.py build
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob
+          files=(dist/*.zip)
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "No skills yet — skipping release."
+            exit 0
+          fi
+          gh release delete skills --yes --cleanup-tag || true
+          gh release create skills "${files[@]}" \
+            --title "مكتبة السكيلات — Skills" \
+            --notes "آخر نسخة من كل السكيلات. حمّل ملف ZIP وارفعه في claude.ai من Customize ← Skills." \
+            --latest
