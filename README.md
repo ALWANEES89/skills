@@ -9,7 +9,7 @@
 <!-- CATALOG:START -->
 | السكيل | الوصف | الإصدار | تحميل |
 |---|---|---|---|
-| `hilal-presentation-studio` | Build cinematic, interactive Arabic RTL or bilingual HTML presentations, workshops and pitch decks with animations, audience interactions, speaker mode and QA. | 2.0.0 | [ZIP](https://github.com/ALWANEES89/skills/releases/latest/download/hilal-presentation-studio.zip) |
+| `hilal-presentation-studio` | Build cinematic Arabic RTL or bilingual HTML decks from briefs or PowerPoint (.pptx), with interactive 3D, hand gestures, live QR voting, speaker tools and QA. | 2.1.0 | [ZIP](https://github.com/ALWANEES89/skills/releases/latest/download/hilal-presentation-studio.zip) |
 
 **تركيب سريع في Claude Code (خطوة وحدة):**
 

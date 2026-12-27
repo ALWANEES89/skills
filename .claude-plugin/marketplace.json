@@ -9,8 +9,8 @@
     {
       "name": "hilal-presentation-studio",
       "source": "./plugins/hilal-presentation-studio",
-      "description": "Build cinematic, interactive Arabic RTL or bilingual HTML presentations, workshops and pitch decks with animations, audience interactions, speaker mode and QA.",
-      "version": "2.0.0"
+      "description": "Build cinematic Arabic RTL or bilingual HTML decks from briefs or PowerPoint (.pptx), with interactive 3D, hand gestures, live QR voting, speaker tools and QA.",
+      "version": "2.1.0"
     }
   ]
 }

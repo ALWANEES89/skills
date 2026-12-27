@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "dependencies": {
+    "three": "0.160.0",
+    "qrcode": "1.5.4",
+    "@mediapipe/tasks-vision": "0.10.22-rc.20250304",
+    "@fontsource/amiri": "6.0.0"
+  }
+}
